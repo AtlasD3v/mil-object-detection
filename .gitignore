@@ -1,24 +1,47 @@
-# Игнорируем виртуальное окружение
-venv/
-.venv/
-env/
+cat > .gitignore << 'EOF'
 
-# Игнорируем файлы Python
+# Python cache
 __pycache__/
 *.pyc
+*.pyo
+*.pyd
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
 
-# Игнорируем ДАТА СЕТЫ
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Датасеты и большие данные (игнорируем полностью)
 data/
 datasets/
+raw_data/
+processed_data/
 *.zip
+*.tar
 *.tar.gz
+*.rar
 
-# Игнорируем тяжелые веса обученных моделей (.pt, .pth)
+# Тяжёлые веса моделей
 *.pt
 *.pth
+*.onnx
 weights/
+checkpoints/
 runs/
+results/models/
+
+# Логи и временные файлы
+logs/
+*.log
+tensorboard/
+wandb/
 
 # Системные файлы
 .DS_Store
-.ipynb_checkpoints/
+Thumbs.db
+
+# Опционально: большие output'ы (если не нужны)
+__pycache__/
+EOF
