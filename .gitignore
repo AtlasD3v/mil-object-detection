@@ -1,47 +1,19 @@
-cat > .gitignore << 'EOF'
-
-# Python cache
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-pip-log.txt
-pip-delete-this-directory.txt
-
-# Jupyter
-.ipynb_checkpoints/
-*.ipynb_checkpoints
-
-# Датасеты и большие данные (игнорируем полностью)
+# Data
 data/
 datasets/
-raw_data/
-processed_data/
 *.zip
-*.tar
 *.tar.gz
-*.rar
 
-# Тяжёлые веса моделей
+# Models & checkpoints
 *.pt
 *.pth
-*.onnx
-weights/
 checkpoints/
+weights/
 runs/
 results/models/
 
-# Логи и временные файлы
-logs/
-*.log
-tensorboard/
-wandb/
+# Notebooks checkpoints
+.ipynb_checkpoints/
 
-# Системные файлы
+# OS
 .DS_Store
-Thumbs.db
-
-# Опционально: большие output'ы (если не нужны)
-__pycache__/
-EOF
