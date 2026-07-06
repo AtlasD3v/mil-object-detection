@@ -1,0 +1,24 @@
+# Игнорируем виртуальное окружение
+venv/
+.venv/
+env/
+
+# Игнорируем файлы Python
+__pycache__/
+*.pyc
+
+# Игнорируем ДАТА СЕТЫ
+data/
+datasets/
+*.zip
+*.tar.gz
+
+# Игнорируем тяжелые веса обученных моделей (.pt, .pth)
+*.pt
+*.pth
+weights/
+runs/
+
+# Системные файлы
+.DS_Store
+.ipynb_checkpoints/
