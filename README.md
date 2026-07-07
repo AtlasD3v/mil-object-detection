@@ -96,6 +96,6 @@ resolution_h = 640
 2. Запустить нужный `python main.py --model <name> --mode train`.
 3. Оценить: `python main.py --model <name> --mode eval` — получите
    общий mAP и per-class breakdown (важно для отслеживания дисбаланса
-   классов техника/пехота).
+   классов).
 4. Использовать `src/utils/plotting.py` для построения графиков в
-   `results/plots/` — они пойдут в раздел «Результаты» отчёта.
+   `results/plots/`
